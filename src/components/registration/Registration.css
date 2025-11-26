@@ -1,0 +1,58 @@
+/* Make the entire page white + center everything */
+body {
+    background: white;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  /* Centered card */
+  .container {
+    width: 350px;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+  }
+  
+  /* Form layout */
+  form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Input styling */
+  input {
+    margin-bottom: 12px;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+  
+  /* Button styling */
+  button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  button:nth-of-type(1),
+  button:nth-of-type(2) {
+    background: black;
+    color: white;
+  }
+  
+  /* Google button */
+  button:nth-of-type(3) {
+    background: #f1f5f9;
+    border: 1px solid #ccc;
+  }
+  
